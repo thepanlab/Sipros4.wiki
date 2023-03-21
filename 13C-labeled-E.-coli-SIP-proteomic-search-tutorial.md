@@ -27,7 +27,7 @@ wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/.raw
 
 ```bash
 cd bin
-wget https://github.com/xyz1396/SiprosToolKits/releases/download/4.0/siprosRelease.zip
+wget https://github.com/thepanlab/SiprosToolKits/releases/download/4.0/siprosRelease.zip
 unzip siprosRelease.zip
 chmod +x bin/*
 ```
