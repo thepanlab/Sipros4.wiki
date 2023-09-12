@@ -24,11 +24,13 @@ login link: https://www.ebi.ac.uk/pride/
 >  Username: reviewer_pxd041414@ebi.ac.uk
 >  Password: T2Gax3k2
 
+### following link has not been public yet
+
 ```
 # Download raw file with 1% 13C
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/Pan_062822_X1iso5.raw -O raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/Pan_062822_X1iso5.raw -P raw
 # Download raw file with 50% 13C  
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/Pan_052322_X13.raw -O raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/Pan_052322_X13.raw -P raw
 ```
 
 ### Download Sipros program
@@ -54,8 +56,8 @@ mono sipros/bin/Raxport.exe -i raw -o ft -j 8
 
 ```
 # download E. coli protein fasta sequence
-wget https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/reference_proteomes/Bacteria/UP000000625/UP000000625_83333.fasta.gz -O fasta
-gunzip UP000000625_83333.fasta.gz -d fasta
+wget https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/reference_proteomes/Bacteria/UP000000625/UP000000625_83333.fasta.gz -P fasta
+gunzip fasta/*.fasta.gz
 
 conda activate py2
 # make reverse
