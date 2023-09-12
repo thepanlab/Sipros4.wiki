@@ -25,11 +25,13 @@ login link: https://www.ebi.ac.uk/pride/
 >
 >  **Password:** VVmWPYSV
 
+#### following link has not been public yet
+
 ```
 # Download raw file with 1% 13C
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/AMD_DynamicSIP_SampleD_TimePoint0_BRmixed_WC_Velos_OrbiMS2_Run2_020210_08.raw -O raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/AMD_DynamicSIP_SampleD_TimePoint0_BRmixed_WC_Velos_OrbiMS2_Run2_020210_08.raw -P raw
 # Download raw file with 50% 13C  
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/AMD_StandardEnrichment_SampleBeta_50Percent15N_Velos_OrbiMS2_Run2_020110_04.raw -O raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/AMD_StandardEnrichment_SampleBeta_50Percent15N_Velos_OrbiMS2_Run2_020110_04.raw -P raw
 ```
 
 ### Download Sipros program
@@ -55,8 +57,8 @@ mono sipros/bin/Raxport.exe -i raw -o ft -j 8
 
 ```
 # download AMD protein fasta sequence
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/db.faa -O fasta
-gunzip UP000000625_83333.fasta.gz -d fasta
+# this link has not been public now, you can download it from reviwer link
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/db.faa -P fasta
 
 conda activate py2
 # make reverse
@@ -123,7 +125,7 @@ export OMP_NUM_THREADS=10
 configs=(configs/*.cfg)
 # OMP_NUM_THREADS is the process number that you want to limit
 echo "${configs[@]}" | xargs -n 1 -P 8 \
-        bash -c 'sipros/bin/SiprosV4OMP -f ft/Pan_052322_X13.FT2 -c $0 -o sip'
+        bash -c 'sipros/bin/SiprosV4OMP -f ft/AMD_StandardEnrichment_SampleBeta_50Percent15N_Velos_OrbiMS2_Run2_020110_04.FT2 -c $0 -o sip'
 
 conda activate py2
 
