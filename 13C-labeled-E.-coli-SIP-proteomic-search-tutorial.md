@@ -80,7 +80,7 @@ conda activate py2
 python sipros/EnsembleScripts/sipros_psm_tabulating.py \
     -i regular -c sipros/configTemplates/SiprosEnsembleConfig.cfg \
     -o regular
-# output file is . Spe2Pep.txt
+# output file is the .tab file
     
 # filter PSMs, output qualified PSMs to *.psm.txt file
 python sipros/EnsembleScripts/sipros_ensemble_filtering.py \
