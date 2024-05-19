@@ -151,7 +151,7 @@ Rscript sipros/V4Scripts/refineProteinFDR.R \
     -fdr 0.01 \
     -o sip/coli
 
-# get SIP abundance of each protein in each FT2 file or raw file. -thr set the treshold of isotopic atom%
+# get SIP abundance of each protein in each FT2 file or raw file. -thr set the threshold of isotopic atom%
 Rscript sipros/V4Scripts/getLabelPCTinEachFT.R \
     -pro sip/coli.proRefineFDR.txt \
     -psm sip/*.psm.txt \
@@ -161,4 +161,4 @@ Rscript sipros/V4Scripts/getLabelPCTinEachFT.R \
 
 The isotopic abundance of PSMs and peptides is in the "SearchName" column in *.psm.txt. The percentage in "SearchName" is multiplied by 1000
 
-The isotopic abundance of Proteins is in the "AverageEnrichmentLevel" column in *.pro.cluster.txt and in *.LabelPCTcount.txt. The percentage in "AverageEnrichmentLevel" is multiplied by 1000
+The isotopic abundance of Proteins is in the "AverageEnrichmentLevel" column in *.pro.cluster.txt and in *.LabelPCTcount.txt. The percentage in the "AverageEnrichmentLevel" column is multiplied by 1000. *_PCTcount column is PSM isotopic abundance (%) of PSMs (splitter by ",") identified of each protein in each raw file. The "*_medianPCTcount" column is the isotopic median abundance (%) of each protein. "_labeledCount" is SIP-labeled PSMs count of each protein in each raw file.
