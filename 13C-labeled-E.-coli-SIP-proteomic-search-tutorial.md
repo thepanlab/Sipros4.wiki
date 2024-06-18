@@ -15,22 +15,13 @@ fasta is for protein sequence fasta file. raw is for raw files. ft is for conver
 ```
 mkdir fasta raw ft regular sip configs sipros
 ```
-
 ### Download raw file
-
-#### for reviewer
-
-login link: https://www.ebi.ac.uk/pride/
->  Username: reviewer_pxd041414@ebi.ac.uk
->  Password: T2Gax3k2
-
-### following link has not been public yet
 
 ```
 # Download raw file with 1% 13C
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/Pan_062822_X1iso5.raw -P raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041414/Pan_062822_X1iso5.raw -P raw
 # Download raw file with 50% 13C  
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/Pan_052322_X13.raw -P raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041414/Pan_052322_X13.raw -P raw
 ```
 
 ### Download Sipros program
