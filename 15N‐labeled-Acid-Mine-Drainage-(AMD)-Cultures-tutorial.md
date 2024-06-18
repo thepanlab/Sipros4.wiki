@@ -18,20 +18,11 @@ mkdir fasta raw ft regular sip configs sipros
 
 ### Download raw file
 
-#### for reviewer
-
-login link: https://www.ebi.ac.uk/pride/
->  **Username:** reviewer_pxd041958@ebi.ac.uk
->
->  **Password:** VVmWPYSV
-
-#### following link has not been public yet
-
 ```
-# Download raw file with 1% 13C
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/AMD_DynamicSIP_SampleD_TimePoint0_BRmixed_WC_Velos_OrbiMS2_Run2_020210_08.raw -P raw
-# Download raw file with 50% 13C  
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/AMD_StandardEnrichment_SampleBeta_50Percent15N_Velos_OrbiMS2_Run2_020110_04.raw -P raw
+# Download raw file with 0.368% 15N
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041958/AMD_DynamicSIP_SampleD_TimePoint0_BRmixed_WC_Velos_OrbiMS2_Run2_020210_08.raw -P raw
+# Download raw file with 50% 15N  
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041958/AMD_StandardEnrichment_SampleBeta_50Percent15N_Velos_OrbiMS2_Run2_020110_04.raw -P raw
 ```
 
 ### Download Sipros program
@@ -57,13 +48,13 @@ mono sipros/bin/Raxport.exe -i raw -o ft -j 8
 
 ```
 # download AMD protein fasta sequence
-# this link has not been public now, you can download it from reviwer link
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD041414/db.faa -P fasta
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041958/db.faa -P fasta
+mv fasta/db.faa fasta/db.fasta
 
 conda activate py2
 # make reverse
 python sipros/EnsembleScripts/sipros_prepare_protein_database.py \
-    -i fasta/UP000000625_83333.fasta \
+    -i fasta/db.fasta \
     -o fasta/Decoy.fasta \
     -c sipros/configTemplates/SiprosEnsembleConfig.cfg
 ```
