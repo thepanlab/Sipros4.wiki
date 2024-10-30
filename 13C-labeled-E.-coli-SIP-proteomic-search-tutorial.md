@@ -1,8 +1,8 @@
 This tutorial shows how to perform stable isotope labeling (SIP) proteomics search using Sipros on 13C-labeled E. coli DDA mass spectrometry data. This workflow works on WSL Ubuntu 20.04 in Windows 11 and CentOS 7.
 
-### conda version for linux (recommand)
+### install sipros conda environment for linux (recommand)
 
-[conda version](https://anaconda.org/bioconda/sipros)
+[sipros on bioconda](https://anaconda.org/bioconda/sipros)
 
 You can replace the command and cfg files like the following code in the next steps within the sipros conda environment.
 
@@ -51,7 +51,7 @@ wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041414/Pan_062822_X
 wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2024/06/PXD041414/Pan_052322_X13.raw -P raw
 ```
 
-### Download Sipros program
+### Download Sipros program (if you don't want to install sipros conda environment)
 
 ```
 wget https://github.com/xyz1396/SiprosToolKits/releases/download/4.0/siprosRelease.zip
