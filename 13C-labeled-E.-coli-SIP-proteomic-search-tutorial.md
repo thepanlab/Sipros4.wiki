@@ -11,6 +11,7 @@ conda create -n sipros bioconda::sipros
 conda activate sipros
 # get help
 copyConfigTemplate -h
+configGenerator -h
 Raxport -h
 SiprosEnsembleOMP -h
 EnsembleScripts_sipros_prepare_protein_database -h
